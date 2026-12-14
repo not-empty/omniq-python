@@ -1,17 +1,17 @@
 [project]
 name = "omniq"
-version = "4.0.0"
+version = "5.0.0"
 authors = [
   { name="Not Empty Foundation", email="dev@not-empty.org" },
 ]
-description = "OmniQ v1 - Redis+Lua queue Python SDK"
+description = "OmniQ - Redis+Lua queue Python SDK"
 readme = "README.md"
 classifiers = [
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Operating System :: OS Independent",
 ]
-requires-python = ">=3.9"
+requires-python = ">=3.12.16"
 dependencies = ["redis>=5.0.0", "ulid-py>=1.1.0"]
 
 [project.urls]
